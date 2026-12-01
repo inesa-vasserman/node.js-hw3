@@ -1,0 +1,47 @@
+
+### Get all users
+GET http://127.0.0.1:3030/api/users
+
+### Create user Maya
+POST http://127.0.0.1:3030/api/users
+Content-Type: application/json
+
+{
+  "id": 2,
+  "username": "Maya"
+}
+
+### Create user Alex
+POST http://127.0.0.1:3030/api/users
+Content-Type: application/json
+
+{
+  "id": 3,
+  "username": "Alex"
+}
+
+### Create user Diana
+POST http://127.0.0.1:3030/api/users
+Content-Type: application/json
+
+{
+  "id": 4,
+  "username": "Diana"
+}
+
+### Update user
+PUT http://127.0.0.1:3030/api/users/1
+Content-Type: application/json
+
+{
+  "username": "Maya Updated"
+}
+
+### Delete user
+DELETE http://127.0.0.1:3030/api/users/2
+
+### Get users after deletion
+GET http://127.0.0.1:3030/api/users
+
+### Delete nonexistent user
+DELETE http://127.0.0.1:3030/api/users/999
